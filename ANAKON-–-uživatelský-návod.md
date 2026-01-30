@@ -1,4 +1,4 @@
-## Úvod
+## 📘 Úvod
 
 Tento návod je určen zaměstnancům knihoven, kteří pracují s knihovním katalogem nebo digitální knihovnou Kramerius a potřebují lépe porozumět datům, která spravují.
 Návod nepředpokládá znalost programování, databází ani technických detailů fungování systémů. Vychází z předpokladu, že uživatel zná základní principy knihovních záznamů (např. MARC 21, pole, podpole, vazby mezi záznamy).
@@ -9,7 +9,7 @@ Cílem Anakonu je umožnit knihovníkovi:
 bez nutnosti zásahu IT oddělení a dalších technických pracovníků.
 Aplikace existuje v české a anglické jazykové mutaci.
 
-# Co je ANAKON
+# 🧩 Co je ANAKON
 
 Anakon je analytický a kontrolní nástroj určený pro práci s knihovními daty. Slouží k pokročilému vyhledávání, kontrole a porovnávání záznamů v:
    - knihovním katalogu,
@@ -24,17 +24,17 @@ Pomocí Anakonu lze:
 
 Anakon nenahrazuje katalogizační systém a neumožňuje přímé opravy záznamů. Slouží k analýze a identifikaci problémů, nikoli k jejich editaci.
 
-## Jak ANAKON funguje
+## 🧭 Jak ANAKON funguje
 
 Anakon je rozdělen do několika hlavních sekcí:
 
-### Katalog
+### 📚 Katalog
 
 Sekce Katalog slouží k práci s daty vybrané knihovny. Uživatel může:
    - vyhledávat v celém fondu knihovny,
    - nebo v konkrétní bázi (např. MZK01, MZK03), pokud je fond takto členěn.
 
-### Kramerius
+### 💻 Kramerius
 
 V sekci Kramerius lze pracovat s daty digitálních knihoven využívajících Kramerius ve verzi 7 a vyšší. Možné je:
    - analyzovat jednu konkrétní digitální knihovnu,
@@ -44,7 +44,7 @@ Součástí této sekce je také diagnostika, která slouží ke kontrole zjevn�
    - problémy ve struktuře dokumentů,
    - chybně přiřazené nebo neplatné licence.
 
-### Procesy
+### 🧵 Procesy
 
 Sekce Procesy obsahuje technické skripty, které nelze sestavit běžnou konstrukcí dotazu nad vyhledávacím indexem. Tyto skripty často pracují s neindexovanými daty, případně kombinují data z více systémů (např. katalogu a digitální knihovny).
 Z principu svého fungování:
@@ -59,15 +59,15 @@ Tyto dotazy:
    - slouží k dlouhodobému sledování konkrétních jevů,
    - nejsou běžně vytvářeny samotným uživatelem.
 
-### Administrace
+### ⚙️ Administrace
 
 Sekce Administrace je určena pouze oprávněným uživatelům a slouží ke správě aplikace.
 
-### Uživatelský účet
+### 👤 Uživatelský účet
 
 Slouží k odhlášení uživatele a umožňuje přepnout aplikaci do z češtiny do angličtiny.
 
-## Jak ANAKON pracuje s daty
+## 🧮 Jak ANAKON pracuje s daty
 
 Anakon pracuje s daty podobně jako tabulkový procesor:
    - každý řádek představuje jeden záznam,
@@ -84,12 +84,11 @@ Práce s výsledky je v principu podobná práci s Excelovou tabulkou:
 
 Poznámka: S ohledem na rozsah knihovních fondů se pro stažení připraví vždy pouze počet záznamů zobrazených na aktuální stránce. Počet zobrazených záznamů lze upravit pomocí přepínače. Je možné zobrazit 50 – 20 000 záznamů.
 
+# 🧭 Jak pracovat s jednotlivými sekcemi
 
-# Jak pracovat s jednotlivými sekcemi
+## 📚 Sekce Katalog
 
-## Sekce Katalog
-
-### Výběr knihovny
+### 🏛 Výběr knihovny
 
 Nejprve je nutné zvolit knihovnu, se kterou chcete pracovat. Pokud má knihovna více bází, můžete:
    - vybrat konkrétní bázi,
@@ -98,7 +97,7 @@ Nejprve je nutné zvolit knihovnu, se kterou chcete pracovat. Pokud má knihovna
 
 Anakon si bude pamatovat poslední zvolenou bázi, dokud tento výběr nezměníte.
 
-### Četnosti
+### 📊 Četnosti
 
 Funkce Četnosti umožňuje zobrazit přehled hodnot uložených v datech a počet jejich výskytů v záznamech.
 Uživatel může vybrat:
@@ -107,11 +106,12 @@ Uživatel může vybrat:
 
 Výsledkem je tabulka, která zobrazuje jednotlivé hodnoty (nebo jejich kombinace) a počet záznamů, ve kterých se vyskytují. Výsledky jsou automaticky seřazeny od nejčastějších po nejméně časté.
 
-Příklad:
+🧪 **Příklad:**
 
 Při výběru pole autor se zobrazí počet záznamů pro jednotlivé autory.
 
 Při kombinaci polí autor + žánr se zobrazí počet záznamů pro jednotlivé kombinace autora a žánru (např. Autor A – sci-fi: 15 záznamů).
+
 Četnosti lze využít například pro:
    - rychlé statistické přehledy,
    - kontrolu nekonzistentních zápisů,
@@ -119,17 +119,17 @@ Při kombinaci polí autor + žánr se zobrazí počet záznamů pro jednotlivé
 
 S výslednou tabulkou lze dále pracovat – data lze filtrovat, řadit a použít je jako podklad pro další práci.
 
-Příklady:
+🧪 **Příklady:**
 
 Zadání s jedním polem četnosti:
 
 Zadání s kombinací polí četnosti a volba konkrétní podmínky:
 
-### Filtry a podmínky
+### ☑️ Filtry a podmínky
 
 Výsledky vyhledávání lze dále omezovat pomocí filtrů.
 
-#### Podmínky
+#### 🧩 Podmínky
 
 Filtry se skládají z jednotlivých podmínek, které lze:
    - seskupovat pomocí logických operátorů AND / OR,
@@ -138,23 +138,19 @@ Filtry se skládají z jednotlivých podmínek, které lze:
 
 Podmínky lze zadávat nejen v rámci jednotlivých polí, ale i na konkrétní podpole.
 
-#### Existence a neexistence polí
+#### 🚫 Existence a neexistence polí
 
 Existenci nebo neexistenci pole či podpole lze zadat prázdnou hodnotou a vhodným operátorem:
 Existence se zadá jako podmínka, která má prázdný zadaný text a vybraný operátor je „rovná se“. U neexistence je to potom operátor „nerovná se“.
 
-
-Podmínka 700 = → existuje pole 700
-
-Podmínka 700.a = → existuje pole 700 a zároveň v něm existuje podpole a
-
-Podmínka 700 ≠ → neexistuje pole 700
-
+Podmínka 700 = → existuje pole 700  
+Podmínka 700.a = → existuje pole 700 a zároveň v něm existuje podpole a  
+Podmínka 700 ≠ → neexistuje pole 700  
 Podmínka 700.a ≠ → neexistuje pole 700 nebo v něm neexistuje podpole a
 
-### Přepínače vyhledávání
+### 🔀 Přepínače vyhledávání
 
-#### Case sensitive  aA
+#### 🔤 Case sensitive  aA
 
 Výchozí nastavení je nerozlišovat velikost písmen (case insensitive). Toto chování platí pouze pro základní znaky abecedy.
    - a = A
@@ -162,7 +158,7 @@ Výchozí nastavení je nerozlišovat velikost písmen (case insensitive). Toto 
 
 Zapnutím přepínače case sensitive se velikost písmen rozlišuje.
 
-#### Regulární výraz  .*
+#### 🧬 Regulární výraz  .*
 
 U textových polí lze zapnout vyhledávání pomocí regulárního výrazu. To umožňuje pokročilé vzory hledání.
 Základní příklady:
@@ -173,7 +169,7 @@ Základní příklady:
 
 Kotvy ^ a $ nejsou podporované.
 
-#### Více hodnot
+#### 🧾 Více hodnot
 
 U některých podmínek je možné zadat více hodnot současně pomocí víceřádkového vstupu. Každá hodnota se zadává na samostatný řádek.
 Hodnoty zadané tímto způsobem jsou mezi sebou vždy spojeny logickým operátorem OR. Slouží tedy jako výčet možností, kdy stačí splnění alespoň jedné z nich.
@@ -186,12 +182,12 @@ Logické operátory AND / OR lze měnit pouze mezi jednotlivými dotazy nebo mez
 
 V rámci jedné podmínky s víceřádkovým zadáním se vždy používá pouze operátor OR.
 
-### Speciální symboly v textových polích
+### ✳️ Speciální symboly v textových polích
 
    - * nahrazuje libovolný počet znaků (včetně nuly).
    - Pokud hvězdičku nezadáte, systém ji automaticky doplní na začátek i konec (vyhledávání „obsahuje“).
 
-Příklady:
+🧪 **Příklady:**
    - Karel → obsahuje „Karel"
    - "Karel" → přesná shoda
    - Karel* → začíná na „Karel"
@@ -199,14 +195,15 @@ Příklady:
 
 Pro vyhledávání znaků * nebo " přímo v datech je nutné použít regulární výraz.
 
-Příklad z praxe:
+🧪 **Příklad z praxe:**
+
 Zjištění, kolik knih od Karla Absolona není v daném katalogu uvedeno ve stavu “digitalizováno” (nemá vyplněné url v poli 856) a zároveň má přiděleno platné číslo ČNB. Zároveň zjišťuje u jednotlivých záznamů pro nalezení knih ve skladu knihovny (signatury, čárové kódy), aby knihy mohly být připraveny pro digitalizaci.
 
-### Zobrazení výsledků
+### 📋 Zobrazení výsledků
 
 Výsledky vyhledávání v sekci Kramerius se zobrazují v tabulce, která umožňuje další práci s nalezenými daty. Tabulka neslouží pouze k pasivnímu prohlížení výsledků, ale funguje jako pracovní plocha pro jejich třídění, filtrování a přípravu k exportu.
 
-#### Práce s tabulkou výsledků
+#### 🧰 Práce s tabulkou výsledků
 
 V horní části tabulky se nachází nástroje, které umožňují:
    - řazení výsledků podle jednotlivých sloupců,
@@ -217,14 +214,14 @@ V horní části tabulky se nachází nástroje, které umožňují:
 
 Tyto nástroje fungují obdobně jako u tabulkových procesorů a umožňují uživateli rychle se zorientovat i ve větším množství výsledků. Vždy je nutné rozkliknout konkrétní pole (název sloupce), aby se panel nástrojů zobrazil.
 
-#### Export výsledků
+#### 💾 Export výsledků
 
 Tabulku výsledků je možné stáhnout ve formátu CSV a dále s ní pracovat například v Excelu nebo jiném analytickém nástroji.
 Důležité upozornění:
 Do CSV se vždy exportují pouze ta data, která jsou aktuálně zobrazena v tabulce. Pokud potřebujete stáhnout větší množství záznamů, je nutné tomu předem přizpůsobit počet zobrazených výsledků na stránce.
 Export tak přesně odpovídá tomu, co uživatel vidí na obrazovce – včetně aplikovaných filtrů, řazení a úprav sloupců.
 
-#### Detail záznamu v katalogu
+#### 🔎 Detail záznamu v katalogu
 
 V sekci Katalog lze z výsledků vyhledávání rozkliknout jednotlivé záznamy a zobrazit jejich detail. Detail slouží k rychlé kontrole katalogizačních dat bez nutnosti přepínat do katalogizačního systému.
 
@@ -238,13 +235,13 @@ Díky detailu záznamu může uživatel:
    - zkontrolovat obsah jednotlivých polí a podpolí,
    - a v případě potřeby přejít přímo na záznam v knihovním katalogu.
 
-Příklad zobrazení záznamu:
+🧪 **Příklad zobrazení záznamu:**
 
-## Sekce Kramerius
+## 💻 Sekce Kramerius
 
 Sekce Kramerius je určena pro analýzu a kontrolu dat v digitálních knihovnách využívajících systém Kramerius (verze 7 a vyšší).
 
-### Vyhledávání v jedné nebo více digitálních knihovnách
+### 🔎 Vyhledávání v jedné nebo více digitálních knihovnách
 
 Při práci v této sekci si uživatel může zvolit:
    - konkrétní digitální knihovnu, nad kterou bude dotaz proveden,
@@ -257,7 +254,7 @@ Po provedení dotazu nad více knihovnami je možné:
    - rozbalit výsledky zvlášť pro jednotlivé digitální knihovny,
    - detailně se věnovat pouze těm institucím, které jsou pro vaši práci relevantní.
 
-#### Četnosti a filtry
+#### 📊 Četnosti a filtry
 
 Funkce Četnosti i Filtry fungují v sekci Kramerius obdobně jako v katalogové části. Uživatel může:
    - zobrazit přehled hodnot vybraných polí,
@@ -269,7 +266,7 @@ Tyto nástroje umožňují rychle identifikovat například:
    - chybné nebo neúplné vazby,
    - objekty s neplatnými nebo chybějícími identifikátory.
 
-#### Detail záznamu v digitální knihovně
+#### 🔎 Detail záznamu v digitální knihovně
 
 Jednou z klíčových výhod sekce Kramerius je možnost rozkliknout jednotlivé dokumenty přímo z výsledků vyhledávání a zobrazit jejich detail.
 
@@ -291,20 +288,20 @@ Díky tomu uživatel může:
    - a v případě potřeby okamžitě přejít na objekt v produkčním rozhraní digitální knihovny.
 
 Sekce Kramerius tak slouží nejen k vyhledávání, ale i k detailní diagnostice digitálních dokumentů a jejich metadat z jednoho místa.
-Příklad zobrazení záznamu z digitální knihovny:
+🧪 **Příklad zobrazení záznamu z digitální knihovny:**
 
-### Diagnostika
+### 🧪 Diagnostika
 
 Součástí sekce Kramerius je nástroj Diagnostika, který slouží k rychlé kontrole stavu dat v digitální knihovně.
 
-#### Výběr knihovny
+#### 🏛 Výběr knihovny
 
 Nejprve si uživatel zvolí:
    - jednu digitální knihovnu, nebo
    - více digitálních knihoven současně.
 Diagnostika se vždy spouští pouze nad vybranými knihovnami.
 
-#### Spuštění diagnostiky
+#### ▶️ Spuštění diagnostiky
 
 Uživatel vybere jednu nebo více diagnostik ze seznamu a spustí jejich kontrolu. Diagnostiky jsou rozdělené do tematických skupin (např. strukturální nebo licenční).
 
@@ -315,7 +312,7 @@ Typicky se může jednat například o:
 
 Konkrétní nabídka diagnostik se může v čase měnit nebo rozšiřovat.
 
-#### Výsledky diagnostiky
+#### 📋 Výsledky diagnostiky
 
 Výsledky diagnostiky se zobrazují v přehledné tabulce. S výsledky lze pracovat stejným způsobem jako s běžnými výsledky vyhledávání:
    - filtrovat je,
@@ -325,9 +322,9 @@ Výsledky diagnostiky se zobrazují v přehledné tabulce. S výsledky lze praco
 
 Diagnostika slouží jako rychlá kontrola dat, která pomáhá odhalit problémové záznamy bez nutnosti ručního procházení digitální knihovny.
 
-## Sekce Procesy
+## 🧵 Sekce Procesy
 
-### Dlouhotrvající dotazy
+### ⏳ Dlouhotrvající dotazy
 
 Sekce Procesy obsahuje tzv. dlouhotrvající dotazy. Jde o speciální analytické procesy, které nelze realizovat běžným vyhledáváním nad indexovanými poli.
 
@@ -337,7 +334,7 @@ Tyto dotazy jsou určeny zejména pro:
    - vícekrokové zpracování,
    - dlouhodobé nebo opakované sledování konkrétních jevů v datech.
 
-#### Spuštění dlouhotrvajícího dotazu
+#### ▶️ Spuštění dlouhotrvajícího dotazu
 
 Uživatel spustí proces kliknutím na „Spustit nový dotaz“. Následně:
    1. vybere konkrétní proces,
@@ -351,7 +348,7 @@ Po spuštění může zpracování:
 
 Délka běhu závisí na typu procesu, rozsahu dat a zadaných parametrech.
 
-#### Příklady dlouhotrvajících dotazů
+#### 🧪 Příklady dlouhotrvajících dotazů
 
 V této sekci se může uživatel setkat například s procesy, které:
    - vyhledávají svazky s podezřele nízkým počtem čísel,
@@ -365,10 +362,11 @@ Zjištění různých variant jména autora, např. Doyle, Arthur Conan s titule
 Konkrétní nabídka procesů se může lišit podle instalace a potřeb instituce.
 Sekce Procesy rozšiřuje možnosti Anakonu o specializované analýzy, které doplňují běžnou práci s katalogem a digitální knihovnou.
 
-#### Role uživatelů
+#### 👤 Role uživatelů
 
 Běžný uživatel nemůže vytvářet ani upravovat dlouhotrvající dotazy.
    - Skripty připravuje a do systému vkládá specialista z IT oddělení / programátor.
    - Uživatel má k dispozici pouze seznam předem připravených procesů, které může spouštět.
 
 Toto rozdělení rolí je záměrné – dlouhotrvající dotazy mohou být technicky náročné a jejich nesprávná konfigurace by mohla vést k chybným výsledkům nebo k nadměrnému zatížení systému.
+
