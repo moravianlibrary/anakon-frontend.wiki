@@ -1,5 +1,3 @@
-# Sekce Katalog
-
 Sekce Katalog slouží k práci s daty vybrané knihovny. Uživatel může:
 - vyhledávat v celém fondu knihovny,
 - nebo v konkrétní bázi (např. MZK01, MZK03), pokud je fond takto členěn.
