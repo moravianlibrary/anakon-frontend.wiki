@@ -1,5 +1,3 @@
-# ANAKON – uživatelský návod
-
 Tento návod je určen zaměstnancům knihoven, kteří pracují s knihovním katalogem nebo digitální knihovnou Kramerius a potřebují lépe porozumět datům, která spravují.
 
 Návod nepředpokládá znalost programování, databází ani technických detailů fungování systémů. Vychází z předpokladu, že uživatel zná základní principy knihovních záznamů (např. MARC 21, pole, podpole, vazby mezi záznamy).
