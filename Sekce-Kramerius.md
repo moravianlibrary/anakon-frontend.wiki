@@ -1,5 +1,3 @@
-# Sekce Kramerius
-
 Sekce Kramerius je určena pro analýzu a kontrolu dat v digitálních knihovnách využívajících systém Kramerius (verze 7 a vyšší).
 
 ## Vyhledávání v jedné nebo více digitálních knihovnách
