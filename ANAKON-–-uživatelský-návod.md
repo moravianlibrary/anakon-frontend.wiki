@@ -7,6 +7,7 @@ Cílem Anakonu je umožnit knihovníkovi:
 - rychle odhalovat chyby a nesrovnalosti,
 - připravovat podklady pro další odbornou práci (opravy, digitalizaci, statistiky),
 bez nutnosti zásahu IT oddělení a dalších technických pracovníků.
+
 Aplikace existuje v české a anglické jazykové mutaci.
 
 # 🧩 Co je ANAKON
@@ -97,6 +98,8 @@ Nejprve je nutné zvolit knihovnu, se kterou chcete pracovat. Pokud má knihovna
 
 Anakon si bude pamatovat poslední zvolenou bázi, dokud tento výběr nezměníte.
 
+<img width="574" height="619" alt="image" src="https://github.com/user-attachments/assets/795f3017-e4dc-4166-b5c1-5c08ad6de6e4" />
+
 ### 📊 Četnosti
 
 Funkce Četnosti umožňuje zobrazit přehled hodnot uložených v datech a počet jejich výskytů v záznamech.
@@ -119,11 +122,19 @@ Při kombinaci polí autor + žánr se zobrazí počet záznamů pro jednotlivé
 
 S výslednou tabulkou lze dále pracovat – data lze filtrovat, řadit a použít je jako podklad pro další práci.
 
-🧪 **Příklady:**
+🔸 Zadání s jedním polem četnosti:
 
-Zadání s jedním polem četnosti:
+<img width="1191" height="654" alt="image" src="https://github.com/user-attachments/assets/73d5e7bd-4136-4487-a349-0203e8efa5b1" />
 
-Zadání s kombinací polí četnosti a volba konkrétní podmínky:
+<img width="1188" height="576" alt="image" src="https://github.com/user-attachments/assets/b7edba94-dda8-46f4-a8e9-81082d5f810d" />
+
+
+🔸 Zadání s kombinací polí četnosti a volba konkrétní podmínky:
+
+<img width="1193" height="668" alt="image" src="https://github.com/user-attachments/assets/fd2f8076-6e4f-4ec5-868d-ce145eae67f0" />
+
+<img width="1186" height="577" alt="image" src="https://github.com/user-attachments/assets/faff1ae2-1771-41d4-8f35-f4f0dd02d505" />
+
 
 ### ☑️ Filtry a podmínky
 
@@ -144,9 +155,16 @@ Existenci nebo neexistenci pole či podpole lze zadat prázdnou hodnotou a vhodn
 Existence se zadá jako podmínka, která má prázdný zadaný text a vybraný operátor je „rovná se“. U neexistence je to potom operátor „nerovná se“.
 
 Podmínka 700 = → existuje pole 700  
+<img width="915" height="55" alt="image" src="https://github.com/user-attachments/assets/f9ebd29c-56ff-493d-8f0a-4471227ac0be" />
+
 Podmínka 700.a = → existuje pole 700 a zároveň v něm existuje podpole a  
+<img width="922" height="59" alt="image" src="https://github.com/user-attachments/assets/45e96d30-47f1-4727-a62e-3fb6606068e4" />
+
 Podmínka 700 ≠ → neexistuje pole 700  
+<img width="917" height="60" alt="image" src="https://github.com/user-attachments/assets/81d156ab-cb04-4a7e-a3ee-5d6532e1d0ee" />
+
 Podmínka 700.a ≠ → neexistuje pole 700 nebo v něm neexistuje podpole a
+<img width="917" height="61" alt="image" src="https://github.com/user-attachments/assets/cfcea19f-a88e-488e-9fbb-c1288a0022a3" />
 
 ### 🔀 Přepínače vyhledávání
 
@@ -162,6 +180,7 @@ Zapnutím přepínače case sensitive se velikost písmen rozlišuje.
 
 U textových polí lze zapnout vyhledávání pomocí regulárního výrazu. To umožňuje pokročilé vzory hledání.
 Základní příklady:
+
    - obsahuje písmeno „a“: .*a.*
    - začíná na „AB“: AB.*
    - končí na .pdf: .*\.pdf
@@ -169,7 +188,7 @@ Základní příklady:
 
 Kotvy ^ a $ nejsou podporované.
 
-#### 🧾 Více hodnot
+#### 🧾 Více hodnot <img width="26" height="24" alt="image" src="https://github.com/user-attachments/assets/2ceaa99d-2dfd-4097-8553-b8bf5e2de4d0" />
 
 U některých podmínek je možné zadat více hodnot současně pomocí víceřádkového vstupu. Každá hodnota se zadává na samostatný řádek.
 Hodnoty zadané tímto způsobem jsou mezi sebou vždy spojeny logickým operátorem OR. Slouží tedy jako výčet možností, kdy stačí splnění alespoň jedné z nich.
@@ -197,7 +216,11 @@ Pro vyhledávání znaků * nebo " přímo v datech je nutné použít regulárn
 
 🧪 **Příklad z praxe:**
 
-Zjištění, kolik knih od Karla Absolona není v daném katalogu uvedeno ve stavu “digitalizováno” (nemá vyplněné url v poli 856) a zároveň má přiděleno platné číslo ČNB. Zároveň zjišťuje u jednotlivých záznamů pro nalezení knih ve skladu knihovny (signatury, čárové kódy), aby knihy mohly být připraveny pro digitalizaci.
+Zjištění, kolik knih od H. P. Lovecrafta není v daném katalogu uvedeno ve stavu “digitalizováno” (nemá vyplněné url v poli 856) a zároveň má přiděleno platné číslo ČNB. Zároveň zjišťuje u jednotlivých záznamů pro nalezení knih ve skladu knihovny (signatury, čárové kódy), aby knihy mohly být připraveny pro digitalizaci.
+
+<img width="1181" height="552" alt="image" src="https://github.com/user-attachments/assets/8c98e9bd-678a-4706-b419-25905fa984ea" />
+
+<img width="1179" height="578" alt="image" src="https://github.com/user-attachments/assets/1357998e-d2a7-4709-8418-530cc046c646" />
 
 ### 📋 Zobrazení výsledků
 
@@ -213,6 +236,11 @@ V horní části tabulky se nachází nástroje, které umožňují:
    - možnost přidání dalších sloupců pro kontrolu nebo doplnění dalších informací z dalších polí
 
 Tyto nástroje fungují obdobně jako u tabulkových procesorů a umožňují uživateli rychle se zorientovat i ve větším množství výsledků. Vždy je nutné rozkliknout konkrétní pole (název sloupce), aby se panel nástrojů zobrazil.
+
+<img width="1198" height="461" alt="image" src="https://github.com/user-attachments/assets/6f1f81fb-800e-4c2e-8078-47eda6b6a896" />
+
+<img width="1190" height="90" alt="image" src="https://github.com/user-attachments/assets/e9ae37f5-75f6-4a78-9b92-a27781109e45" />
+
 
 #### 💾 Export výsledků
 
@@ -236,6 +264,8 @@ Díky detailu záznamu může uživatel:
    - a v případě potřeby přejít přímo na záznam v knihovním katalogu.
 
 🧪 **Příklad zobrazení záznamu:**
+
+<img width="1213" height="570" alt="image" src="https://github.com/user-attachments/assets/9dcf47b8-b029-44ba-8b0e-d57024963afc" />
 
 ## 💻 Sekce Kramerius
 
@@ -288,7 +318,11 @@ Díky tomu uživatel může:
    - a v případě potřeby okamžitě přejít na objekt v produkčním rozhraní digitální knihovny.
 
 Sekce Kramerius tak slouží nejen k vyhledávání, ale i k detailní diagnostice digitálních dokumentů a jejich metadat z jednoho místa.
+
 🧪 **Příklad zobrazení záznamu z digitální knihovny:**
+
+<img width="1202" height="652" alt="image" src="https://github.com/user-attachments/assets/e5f96c12-ad43-4619-a8c7-3179bceacec8" />
+
 
 ### 🧪 Diagnostika
 
@@ -300,6 +334,8 @@ Nejprve si uživatel zvolí:
    - jednu digitální knihovnu, nebo
    - více digitálních knihoven současně.
 Diagnostika se vždy spouští pouze nad vybranými knihovnami.
+
+<img width="1183" height="647" alt="image" src="https://github.com/user-attachments/assets/7644ddb0-3e34-4b14-9824-5041c73798c8" />
 
 #### ▶️ Spuštění diagnostiky
 
