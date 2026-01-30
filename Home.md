@@ -1,1 +1,1 @@
-Welcome to the anakon-frontend wiki!
+Vítejte na Wiki analytického kontrolního nástroje ANAKON.
