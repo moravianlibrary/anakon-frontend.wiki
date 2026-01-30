@@ -1,5 +1,3 @@
-# Co je ANAKON
-
 ANAKON je analytický a kontrolní nástroj určený pro práci s knihovními daty. Slouží k pokročilému vyhledávání, kontrole a porovnávání záznamů v:
 - knihovním katalogu,
 - digitální knihovně Kramerius.
